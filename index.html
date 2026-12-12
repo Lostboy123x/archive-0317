@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ARCHIVE DIVISION // NODE 03:17</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <style>
+    :root {
+      --bg: #050706;
+      --panel: #0a0f0c;
+      --border: #1b2e22;
+      --phosphor: #9ef7b8;
+      --muted: #5a7d66;
+      --alert: #e05d5d;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--phosphor);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .scanlines::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background: repeating-linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0) 0px,
+        rgba(0, 0, 0, 0) 2px,
+        rgba(0, 0, 0, 0.35) 3px,
+        rgba(0, 0, 0, 0.35) 4px
+      );
+      z-index: 40;
+    }
+
+    .vignette::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(circle at center, transparent 55%, rgba(0, 0, 0, 0.78) 100%);
+      z-index: 39;
+    }
+
+    .glow {
+      text-shadow: 0 0 8px rgba(158, 247, 184, 0.35);
+    }
+
+    .alert-glow {
+      color: var(--alert);
+      text-shadow: 0 0 8px rgba(224, 93, 93, 0.35);
+    }
+
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+
+    .cursor {
+      display: inline-block;
+      width: 0.55em;
+      height: 1.05em;
+      background: var(--phosphor);
+      vertical-align: text-bottom;
+      animation: blink 1s steps(1, end) infinite;
+    }
+
+    .panel {
+      background: var(--panel);
+      border: 1px solid var(--border);
+    }
+
+    .btn-term {
+      border: 1px solid var(--border);
+      background: rgba(15, 24, 18, 0.85);
+      color: var(--phosphor);
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-term:hover {
+      background: rgba(30, 51, 37, 0.95);
+      border-color: var(--phosphor);
+    }
+  </style>
+</head>
+<body class="scanlines vignette flex items-center justify-center p-4 sm:p-6">
+  <main class="w-full max-w-2xl panel rounded p-5 sm:p-7 relative z-10 shadow-2xl">
+    <header class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-[#1b2e22] text-xs">
+      <div class="flex items-center gap-2">
+        <span class="inline-block w-2 h-2 rounded-full bg-[#e05d5d] animate-pulse"></span>
+        <span class="tracking-widest glow">ARCHIVE DIVISION // NODE 03:17</span>
+      </div>
+      <div class="flex items-center gap-3 text-[#5a7d66]">
+        <span id="sysClock">03:17:00</span>
+        <button id="humToggle" type="button" class="btn-term px-2.5 py-1 rounded text-xs cursor-pointer">
+          HUM: OFF
+        </button>
+      </div>
+    </header>
+
+    <section class="mt-5 space-y-2 text-xs sm:text-sm leading-relaxed">
+      <p class="text-[#5a7d66]">&gt; MOUNTING RECOVERED_SESSION_01... <span class="text-[#9ef7b8]">OK</span></p>
+      <p class="text-[#5a7d66]">&gt; LAST MODIFIED BY: <span class="text-[#9ef7b8]">M. VANCE (03:17 LOCAL)</span></p>
+      <p class="alert-glow">&gt; NOTICE: EXHIBIT B CONTAINS MICROPHONE INTERFERENCE ONLY. DO NOT ISOLATE.</p>
+    </section>
+
+    <section class="mt-6">
+      <div class="text-xs tracking-widest text-[#5a7d66] mb-3">INDEX OF /SIGNAL_01/</div>
+      <div class="space-y-3">
+        <a
+          href="https://docs.google.com/document/d/1R7LYbIz3VlD9JQXfWtLaSnFfSvZeuklMSsomxD2gyAo/edit?usp=drivesdk"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-term flex items-center justify-between gap-3 w-full px-4 py-3 rounded text-left no-underline"
+        >
+          <div>
+            <div class="text-sm font-semibold glow">FILE #01-SIGNAL [UNRESOLVED]</div>
+            <div class="text-xs text-[#5a7d66] mt-0.5">Incident Log — M. Vance (View-Only Copy)</div>
+          </div>
+          <span class="text-xs tracking-wider shrink-0">[OPEN]</span>
+        </a>
+
+        <a
+          href="https://drive.google.com/file/d/1GNYLa9JLR5nU28Vzj3BDfOX5SmpfjkNx/view?usp=drivesdk"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-term flex items-center justify-between gap-3 w-full px-4 py-3 rounded text-left no-underline"
+        >
+          <div>
+            <div class="text-sm font-semibold glow">EXHIBIT_B_SIGNAL_01.WAV</div>
+            <div class="text-xs text-[#5a7d66] mt-0.5">14.0s Isolated Loop — Raw Uncompressed Audio</div>
+          </div>
+          <span class="text-xs tracking-wider shrink-0">[DOWNLOAD]</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="mt-6 pt-5 border-t border-[#1b2e22]">
+      <label for="tokenInput" class="block text-xs tracking-widest text-[#5a7d66] mb-2">
+        SECONDARY NODE // ENTER 3-DIGIT OVERRIDE OR KEYWORD
+      </label>
+      <form id="tokenForm" class="flex flex-col sm:flex-row gap-2">
+        <input
+          id="tokenInput"
+          type="text"
+          autocomplete="off"
+          placeholder="e.g. ___"
+          class="flex-1 bg-[#050706] border border-[#1b2e22] rounded px-3 py-2 text-sm text-[#9ef7b8] placeholder-[#365240] focus:outline-none focus:border-[#9ef7b8]"
+        />
+        <button type="submit" class="btn-term px-4 py-2 rounded text-xs tracking-widest uppercase cursor-pointer">
+          VERIFY
+        </button>
+      </form>
+      <div id="tokenOutput" class="mt-3 text-xs min-h-[1.25rem]" aria-live="polite"></div>
+    </section>
+
+    <footer class="mt-6 pt-4 border-t border-[#1b2e22] flex items-center justify-between text-[11px] text-[#5a7d66]">
+      <span>SESSION: ACTIVE<span class="cursor ml-1"></span></span>
+      <span>DO NOT DISTRIBUTE</span>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const clockEl = document.getElementById("sysClock");
+      const humBtn = document.getElementById("humToggle");
+      const form = document.getElementById("tokenForm");
+      const input = document.getElementById("tokenInput");
+      const output = document.getElementById("tokenOutput");
+
+      // Clock with subtle 03:17 anomaly flicker
+      function updateClock() {
+        const now = new Date();
+        if (now.getSeconds() % 17 === 0 || now.getSeconds() % 17 === 1) {
+          clockEl.textContent = "03:17:00";
+          clockEl.classList.add("alert-glow");
+        } else {
+          const hh = String(now.getHours()).padStart(2, "0");
+          const mm = String(now.getMinutes()).padStart(2, "0");
+          const ss = String(now.getSeconds()).padStart(2, "0");
+          clockEl.textContent = hh + ":" + mm + ":" + ss;
+          clockEl.classList.remove("alert-glow");
+        }
+      }
+      updateClock();
+      setInterval(updateClock, 1000);
+
+      // Subtle Web Audio API drone
+      let audioCtx = null;
+      let osc1 = null;
+      let osc2 = null;
+      let gainNode = null;
+      let humOn = false;
+
+      humBtn.addEventListener("click", function () {
+        if (!humOn) {
+          const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+          if (!AudioContextClass) {
+            output.innerHTML = '<span class="alert-glow">&gt; AUDIO SUBSYSTEM UNAVAILABLE</span>';
+            return;
+          }
+          if (!audioCtx) {
+            audioCtx = new AudioContextClass();
+          }
+          if (audioCtx.state === "suspended") {
+            audioCtx.resume();
+          }
+          gainNode = audioCtx.createGain();
+          gainNode.gain.value = 0.04;
+
+          osc1 = audioCtx.createOscillator();
+          osc1.type = "sine";
+          osc1.frequency.value = 55;
+
+          osc2 = audioCtx.createOscillator();
+          osc2.type = "triangle";
+          osc2.frequency.value = 82.41;
+
+          osc1.connect(gainNode);
+          osc2.connect(gainNode);
+          gainNode.connect(audioCtx.destination);
+
+          osc1.start();
+          osc2.start();
+          humOn = true;
+          humBtn.textContent = "HUM: ON";
+        } else {
+          if (osc1) { osc1.stop(); osc1.disconnect(); osc1 = null; }
+          if (osc2) { osc2.stop(); osc2.disconnect(); osc2 = null; }
+          if (gainNode) { gainNode.disconnect(); gainNode = null; }
+          humOn = false;
+          humBtn.textContent = "HUM: OFF";
+        }
+      });
+
+      // Override token verification
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        const val = input.value.trim().toUpperCase().replace(/\s+/g, "");
+        if (val === "317" || val === "NOTNOISE" || val === "CASE02_MIRROR") {
+          output.innerHTML =
+            '<div class="p-3 rounded border border-[#1b2e22] bg-[#050706] space-y-2">' +
+            '<div class="glow">&gt; ACCESS GRANTED: NODE 317 VERIFIED.</div>' +
+            '<div class="text-[#5a7d66]">&gt; MIRROR BACKUP LOCATED:</div>' +
+            '<a href="https://docs.google.com/document/d/1vVQV0G-E6yLGH4oirBilV4-dxFhtfjHWbyvwbnOaSro/edit?usp=drivesdk" target="_blank" rel="noopener noreferrer" class="inline-block underline text-[#9ef7b8]">OPEN CASE #02-MIRROR — BACKUP RECOVERY</a>' +
+            '</div>';
+        } else if (!val) {
+          output.innerHTML = '<span class="alert-glow">&gt; ERR_EMPTY: ENTER CODE FROM EXHIBIT B</span>';
+        } else {
+          output.innerHTML = '<span class="alert-glow">&gt; ERR_0317: INVALID TOKEN — CHECK EXHIBIT B FREQUENCIES</span>';
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
